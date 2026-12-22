@@ -1,11 +1,18 @@
 # OpenLine Bureau
 
-**What does the receipt history say actually happened?**
+**Inspect what an AI was authorized to do, what the receiver decided, and what the available evidence says happened.**
 
-An evidence ledger / assurance prototype for autonomous-system consequence
-receipts. It normalizes receipts from independent OpenLine controls
-(Wallet, Receipt Gate, Airlock, experiment evidence) into one inspectable
-record and answers operator questions from receipts — not from vibes.
+OpenLine Bureau brings consequence receipts from Wallet, Receipt Gate,
+Airlock and other receivers into one local evidence ledger. Follow a
+revocation, recovery or model handoff from the summary back to the
+specific records that support it. Unknown outcomes stay unknown.
+
+The published build validated seven frozen experiment bundles and 42
+derived receipts, preserving both positive and negative results without
+changing the source files. [Inspect the evidence](PUBLIC_EVIDENCE.md) ·
+[Run the local demo](#quick-start) · [Use the conformance kit](conformance/README.md).
+This is a local assurance prototype; validation of a bundle is not a
+new independent execution of its experiment or proof of an unobserved effect.
 
 ## What it is
 
@@ -28,8 +35,8 @@ record and answers operator questions from receipts — not from vibes.
 
 ## Core principle
 
-**The Bureau reports what receivers can prove happened at consequence
-boundaries.** Everything else is marked unknown.
+**The Bureau reports the bounded consequence claims supported by the available
+receiver records.** Everything else is marked unknown.
 
 ## Quick start
 
